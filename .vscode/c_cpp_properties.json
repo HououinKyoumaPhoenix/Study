@@ -1,0 +1,15 @@
+{
+  "configurations": [
+    {
+      "name": "Win32-UCRT64",
+      "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+      "cStandard": "c23",
+      "cppStandard": "c++26",
+      "intelliSenseMode": "windows-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/**"
+      ]
+    }
+  ],
+  "version": 4
+}

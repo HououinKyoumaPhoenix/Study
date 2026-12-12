@@ -1,0 +1,11 @@
+{
+  "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+  "C_Cpp.default.cppStandard": "c++26",
+  "C_Cpp.default.cStandard": "c23",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "CMake.useCMakePresets": "always",
+  "cmake.configureOnOpen": true,
+  "cmake.buildDirectory": "${workspaceFolder}/build/debug",
+  "files.encoding": "utf8",
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

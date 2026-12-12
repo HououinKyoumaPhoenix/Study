@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: configure debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "ucrt64-debug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: build debug",
+      "type": "cmake",
+      "command": "build",
+      "targets": ["sandbox"],
+      "preset": "debug",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "CMake: build and run sandbox",
+      "dependsOn": ["CMake: build debug"],
+      "type": "shell",
+      "command": "${workspaceFolder}/build/debug/sandbox/sandbox.exe",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: test",
+      "type": "shell",
+      "command": "ctest",
+      "args": ["--preset", "debug"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: clean",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "${workspaceFolder}/build/debug", "--target", "clean"],
+      "problemMatcher": []
+    }
+  ]
+}
