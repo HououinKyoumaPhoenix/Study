@@ -1,0 +1,3 @@
+[submodule "projects/Calculator RPN"]
+	path = projects/Calculator RPN
+	url = https://github.com/HououinKyoumaPhoenix/Calculator-RPN.git
